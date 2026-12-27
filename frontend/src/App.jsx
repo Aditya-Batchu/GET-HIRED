@@ -1,14 +1,8 @@
-import { ToastContainer } from './components/common/ToastContainer';
-import { useToast } from './hooks/useToast';
-import { AppRoutes } from './routes/AppRoutes';
-
 export default function App() {
-  const { toasts, addToast, removeToast } = useToast();
-
   return (
-    <>
-      <AppRoutes toast={addToast} />
-      <ToastContainer toasts={toasts} onDismiss={removeToast} />
-    </>
+    <main style={{ padding: '2rem', fontFamily: 'system-ui, sans-serif' }}>
+      <h1>Job Tracker</h1>
+      <p>Frontend skeleton is ready. Follow <code>frontend/tasks/task-one.md</code> to build each phase.</p>
+    </main>
   );
 }
